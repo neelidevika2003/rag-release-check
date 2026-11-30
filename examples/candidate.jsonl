@@ -1,0 +1,3 @@
+{"id":"refund","retrieved":["returns-v3"],"cited":["returns-v1"],"abstain":false}
+{"id":"parcel","retrieved":["zones-v2","shipping-v1"],"cited":["shipping-v1","zones-v2"],"abstain":false}
+{"id":"custom","retrieved":[],"cited":[],"abstain":true}

@@ -1,0 +1,3 @@
+{"id":"refund","slice":"policy","sources":["returns-v3"]}
+{"id":"parcel","slice":"shipping","sources":["shipping-v1","zones-v2"]}
+{"id":"custom","slice":"unknown","sources":[]}
